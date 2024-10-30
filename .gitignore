@@ -1,0 +1,46 @@
+# OS / Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+.vs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+.env
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Builds / dists
+build/
+dist/
+site/
+logs/
+*.log
+
+# Cache
+.cache/
+
+# Isaac/Omniverse (user specific caches)
+.omni/
+.omniverse/
+
+# Node (if present)
+node_modules/
+
+# Local temp
+*.tmp
+*.bak
+*~
