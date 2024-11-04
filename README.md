@@ -57,6 +57,23 @@ Replace `<isaac-sim-python>` with the launcher provided by Isaac Sim (e.g., `./p
 - `.gitignore` — Python, editor, build caches
 - `LICENSE` — Apache‑2.0
 
+### Repository structure
+```
+Isaac-lab-ARH2-grasp/
+├─ assets/
+│  └─ ARH2_complete.usd
+├─ scripts/
+│  ├─ Spawn_ARH2_rigid_objects.py
+│  └─ run_rigid_object.py
+├─ LICENSE
+├─ LICENSES/
+│  └─ BSD-3-Clause.txt
+├─ THIRD_PARTY_NOTICES.md
+├─ .gitattributes
+├─ .gitignore
+└─ README.md
+```
+
 ### Notes on assets (LFS)
 - USD and related large/binary assets are tracked via Git LFS (`*.usd, *.usda, *.usdc, *.usdz, *.fbx, *.obj, *.stl, ...`). After cloning, run `git lfs install` once.
 
@@ -65,6 +82,8 @@ Replace `<isaac-sim-python>` with the launcher provided by Isaac Sim (e.g., `./p
 - Isaac Lab: 2.0.2
 
 ### License
-Apache‑2.0. See [LICENSE](LICENSE).
+Apache‑2.0 for this repository. See [LICENSE](LICENSE).
+
+Includes third‑party code from Isaac Lab under BSD‑3‑Clause. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and `LICENSES/BSD-3-Clause.txt`.
 
 
