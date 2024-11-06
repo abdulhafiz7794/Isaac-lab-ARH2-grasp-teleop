@@ -50,27 +50,21 @@ isaaclab.bat -p path\to\script.py
 ```
 Replace `<isaac-sim-python>` with the launcher provided by Isaac Sim (e.g., `./python.sh` or `./python.bat`). Script‑specific arguments will be documented in each script.
 
-### Repository layout
-- `assets/` — USD scene/robot assets (LFS tracked)
-- `scripts/` — staged Python scripts as features are added (WIP)
-- `.gitattributes` — text normalization + LFS rules for USD/3D assets
-- `.gitignore` — Python, editor, build caches
-- `LICENSE` — Apache‑2.0
-
 ### Repository structure
 ```
 Isaac-lab-ARH2-grasp/
-├─ assets/
+├─ assets/                    — USD scene/robot assets (LFS)
 │  └─ ARH2_complete.usd
-├─ scripts/
-│  ├─ Spawn_ARH2_rigid_objects.py
-│  └─ run_rigid_object.py
-├─ LICENSE
+├─ scripts/                   — simulation scripts (WIP)
+│  ├─ Spawn_ARH2_rigid_objects.py      — spawn ARH2 + rigid objects
+│  ├─ spawn_ARH2_rigid_def_obj.py      — ARH2 + rigid + deformable + random actions
+│  └─ ...
+├─ LICENSE                    — Apache‑2.0 (project)
 ├─ LICENSES/
-│  └─ BSD-3-Clause.txt
-├─ THIRD_PARTY_NOTICES.md
-├─ .gitattributes
-├─ .gitignore
+│  └─ BSD-3-Clause.txt        — Isaac Lab license text
+├─ THIRD_PARTY_NOTICES.md     — third‑party attributions
+├─ .gitattributes             — text/LFS rules
+├─ .gitignore                 — Python/editor caches
 └─ README.md
 ```
 
