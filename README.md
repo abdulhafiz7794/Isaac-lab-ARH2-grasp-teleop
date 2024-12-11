@@ -1,6 +1,6 @@
 ### ARH2 Grasp Simulation (Isaac Sim + Isaac Lab)
 
-Build and iterate a grasp simulation environment for the Anthropomorphic Robot Hand (ARH2) using Isaac Sim 4.5.0 and Isaac Lab 2.0.2. This repo will accumulate Python scripts that progressively add features (robot import, scene setup, teleoperation, grasp tasks, logging, evaluation).
+Build and iterate a grasp simulation environment for the Anthropomorphic Robot Hand (ARH2) using Isaac Sim 4.5.0 and Isaac Lab 2.0.2. Scripts progressively add features: robot import, scene setup, teleoperation hooks, grasp tasks, logging, and evaluation.
 
 ### Requirements
 - NVIDIA Isaac Sim 4.5.0
@@ -54,10 +54,15 @@ Replace `<isaac-sim-python>` with the launcher provided by Isaac Sim (e.g., `./p
 ```
 Isaac-lab-ARH2-grasp/
 ├─ assets/                    — USD scene/robot assets (LFS)
-│  └─ ARH2_complete.usd
+│  ├─ARH2_complete.usd
+│  ├─ARH2_simplified.usd
+│  └─ ...
 ├─ scripts/                   — simulation scripts (WIP)
 │  ├─ Spawn_ARH2_rigid_objects.py      — spawn ARH2 + rigid objects
 │  ├─ spawn_ARH2_rigid_def_obj.py      — ARH2 + rigid + deformable + random actions
+│  ├─ ARH2_interactive_scene.py        — InteractiveScene version (multi‑env, per‑step IO)
+│  ├─ ARH2_scene_zmq-server.py         — InteractiveScene + ZeroMQ REP server
+│  ├─ zmq_client-req_test.py           — simple ZMQ REQ client (requests data from server)
 │  └─ ...
 ├─ LICENSE                    — Apache‑2.0 (project)
 ├─ LICENSES/
