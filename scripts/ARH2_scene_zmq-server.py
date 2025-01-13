@@ -69,21 +69,8 @@ from isaaclab.assets import ArticulationCfg, AssetBaseCfg
 from isaaclab.scene import InteractiveScene, InteractiveSceneCfg
 from isaaclab.utils import configclass
 
-from types import SimpleNamespace
-
-# print(dir(isaac_spawn))
-
-# Pre-defined configs
-from isaaclab_assets import CARTPOLE_CFG  # isort:skip
-
-from typing import List
-
-
 # resolve script directory for asset paths
 script_dir = Path(__file__).resolve().parent
-
-import omni.usd
-from pxr import Gf
 
 
 @configclass
